@@ -1,7 +1,7 @@
 # WMS Customer Setup Docs
 
 ## Overview
-This repository captures and maintains standardized documentation of customer-specific WMS (Warehouse Management System) setups. It is intended as a reference for implementation, testing, and support purposes within Datapel.
+This repository captures and maintains standardized documentation of customer-specific WMS (Warehouse Management System) setups. It is intended as a reference for AI tools and humans to assist with implementation, testing, and support of WMS setups within Datapel.
 
 The repository includes:
 
